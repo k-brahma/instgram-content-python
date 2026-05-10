@@ -1,5 +1,8 @@
 {
   "dependencies": {
     "playwright": "^1.59.1"
+  },
+  "scripts": {
+    "fetch:auth": "node fetch_instagram_authenticated_posts.js"
   }
 }
